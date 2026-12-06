@@ -1,0 +1,9 @@
+out/
+*.class
+sources.txt
+~$*
+.idea/
+*.iml
+report/
+*.pdf
+*.docx
